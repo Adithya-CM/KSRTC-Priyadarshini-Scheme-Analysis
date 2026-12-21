@@ -49,8 +49,11 @@ The analysis highlights opportunities to improve bus scheduling, district-wise s
 
 ## Project Files
 
-- Analysis.ipynb – Python analysis and visualisations.
-- Priyadarshini Free Travel.csv – Passenger dataset.
-- District wise operational performance.csv – District operational dataset.
-- Power BI (.pbix) – Interactive report.
+- Data - Original Datasets
+- Cleaned_Data - Cleaned and Processed Datasets
+- Analysis.ipynb – Python Analysis and Visualisations.
+- ksrtc.pbix - Interactive Power BI Report
+- 
+- 
+-
 
