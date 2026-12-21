@@ -42,7 +42,8 @@ To analyse passenger travel patterns, understand district-wise transport operati
 
 ### 1. Passenger Overview 
 ![Passenger Overview](Report_Pages/Passenger_Overview.png)
-2. District Operational Performance – District-wise buses, schedules, passengers and effective kilometres operated.
+
+### 2. District Operational Performance 
 
 ## Business Insights
 
