@@ -44,6 +44,7 @@ To analyse passenger travel patterns, understand district-wise transport operati
 ![Passenger Overview](Report_Pages/Passenger_Overview.png)
 
 ### 2. District Operational Performance 
+![District Operational Performance](Report_Pages/District_Operational_Performance.png)
 
 ## Business Insights
 
