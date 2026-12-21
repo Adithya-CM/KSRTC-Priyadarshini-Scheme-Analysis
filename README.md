@@ -49,11 +49,9 @@ The analysis highlights opportunities to improve bus scheduling, district-wise s
 
 ## Project Files
 
-- Data - Original Datasets
-- Cleaned_Data - Cleaned and Processed Datasets
+- Data - Original Datasets.
+- Cleaned_Data - Cleaned and Processed Datasets.
 - Analysis.ipynb – Python Analysis and Visualisations.
-- ksrtc.pbix - Interactive Power BI Report
-- 
-- 
--
+- ksrtc.pbix - Interactive Power BI Report.
+  
 
