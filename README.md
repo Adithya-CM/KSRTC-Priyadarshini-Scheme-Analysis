@@ -40,7 +40,8 @@ To analyse passenger travel patterns, understand district-wise transport operati
 
 ## PowerBI Report Pages
 
-1. Passenger Overview – Passenger KPIs, daily trends and district-wise passenger distribution.
+### 1. Passenger Overview 
+![Passenger Overview](Report_Pages/Passenger_Overview.png)
 2. District Operational Performance – District-wise buses, schedules, passengers and effective kilometres operated.
 
 ## Business Insights
@@ -51,6 +52,7 @@ The analysis highlights opportunities to improve bus scheduling, district-wise s
 
 - Data - Original Datasets.
 - Cleaned_Data - Cleaned and Processed Datasets.
+- Report_Pages - Screenshots of the Power BI Report Pages
 - Analysis.ipynb – Python Analysis and Visualisations.
 - ksrtc.pbix - Interactive Power BI Report.
   
