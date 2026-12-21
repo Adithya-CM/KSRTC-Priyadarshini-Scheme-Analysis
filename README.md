@@ -54,6 +54,3 @@ The analysis highlights opportunities to improve bus scheduling, district-wise s
 - District wise operational performance.csv – District operational dataset.
 - Power BI (.pbix) – Interactive report.
 
-Conclusion
-
-This project demonstrates an end-to-end data analytics workflow using Python, MySQL and Power BI to understand passenger trends and KSRTC operational performance.
