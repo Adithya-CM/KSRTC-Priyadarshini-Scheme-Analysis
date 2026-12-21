@@ -41,9 +41,11 @@ To analyse passenger travel patterns, understand district-wise transport operati
 ## PowerBI Report Pages
 
 ### 1. Passenger Overview 
+Highlights passenger statistics,daily trends,and district wise distribution
 ![Passenger Overview](Report_Pages/Passenger_Overview.png)
 
 ### 2. District Operational Performance 
+Shows district wise comparisons of passengers,buses,schedules,and kilometers operated
 ![District Operational Performance](Report_Pages/District_Operational_Performance.png)
 
 ## Business Insights
